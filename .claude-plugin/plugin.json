@@ -1,0 +1,5 @@
+{
+  "name": "jj-workflow",
+  "version": "0.1.0",
+  "description": "Streamline jj (Jujutsu) workflow by teaching Claude to prefer jj over git in jj-enabled repositories"
+}
